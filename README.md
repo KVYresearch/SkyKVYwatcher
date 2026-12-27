@@ -1,1 +1,3 @@
 # SkyKVYwatcher
+The program SkyKVYwatcher is designed to detect low-flying FPV drones and alert the operator.
+The program is distributed free of charge.
