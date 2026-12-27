@@ -5,4 +5,4 @@ The program is distributed free of charge.
 ### Bin
 Release program versions. 
 ### Doc
-User manual
+User manual.
